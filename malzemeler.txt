@@ -1,0 +1,61 @@
+Midye: su, zeytinyağı, limon, pirinç, su
+
+Kavurmalı pilav: pirinç, biftek, su
+
+Karışık pizza: hamur, peynir, sucuk
+
+İtalyan pizza: hamur, peynir, biber
+
+Sütlaç: pirinç, şeker, süt
+
+Balık ekmek: balık, ekmek, soğan
+
+Hamburger: domates, burger ekmek, burger köfte
+
+Humus: nohut, limon suyu, tahin
+
+Oreo’s: şeker, süt, krema, çikolata
+
+Kaşarlı pide: peynir, hamur
+
+Şam tatlısı: yoğurt, şeker, fıstık, irmik
+
+Falafel: zeytinyağı, hamur, soğan, maydanoz, nohut
+
+Kase pilav: pirinç, su, zeytinyağı
+
+Lokma: şeker, su, maya
+Karpuz-peynir: karpuz, peynir
+
+Sucuklu pide: sucuk, hamur
+
+Çilekli dondurma: çilek, vanilyalı dondurma
+
+Kavunda dondurma: karadut, vanilyalı dondurma, şeker, kavun
+
+Patlamış mısır: mısır, zeytinyağı
+
+Cacıklı arap köftesi: yoğurt, kıyma, bulgur, zeytinyağı, un
+
+Gözleme: hamur, peynir, maydanoz
+
+Menemen: yumurta, zeytinyağı, domates, biber
+
+Peynirli pizza: hamur, peynir, domates
+
+Sushi: pirinç, su, balık
+
+Patates kızartması: patates
+Cheese burger: peynir, burger ekmek, burger köfte
+
+Tavuk şiş: tavuk eti, pirinç, biber, zeytinyağı
+
+Tavuklu salata: tavuk eti, domates, marul, maydanoz
+
+Izgara balık: balık, soğan, zeytinyağı
+
+Izgara biftek: biftek, patates, zeytinyağı
+
+Çikolatalı donut: hamur, yumurta, çikolata
+
+Balık ekmek: balık, ekmek, soğan
